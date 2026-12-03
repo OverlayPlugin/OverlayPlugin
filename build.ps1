@@ -55,8 +55,8 @@ try {
     del OverlayPlugin\libs\CefSharp.*
 
     # Translations
-    cp -Recurse @("de-DE", "fr-FR", "ja-JP", "ko-KR", "zh-CN") OverlayPlugin
-    cp -Recurse @("libs\de-DE", "libs\fr-FR", "libs\ja-JP", "libs\ko-KR", "libs\zh-CN") OverlayPlugin\libs
+    cp -Recurse @("de-DE", "fr-FR", "ja-JP", "ko-KR", "zh-CN", "zh-TW") OverlayPlugin
+    cp -Recurse @("libs\de-DE", "libs\fr-FR", "libs\ja-JP", "libs\ko-KR", "libs\zh-CN", "libs\zh-TW") OverlayPlugin\libs
 
 
     [xml]$csprojcontents = Get-Content -Path "$PWD\..\..\Directory.Build.props";
