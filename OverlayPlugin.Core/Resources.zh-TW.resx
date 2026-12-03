@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="ActwsShimEnabled" xml:space="preserve">
+    <value>ACTWS相容性功能已啟用。</value>
+  </data>
+
+
+  <data name="WSInvalidDataRecv" xml:space="preserve">
+    <value>收到無效資料：{0}; {1}</value>
+  </data>
+  <data name="OverlayApiSubscribed" xml:space="preserve">
+    <value>{0}: 已訂閱 {1}</value>
+  </data>
+  <data name="WSLoadingCert" xml:space="preserve">
+    <value>WS: 正在載入 SSL 憑證 {0}...</value>
+  </data>
+  <data name="ListSortFailed" xml:space="preserve">
+    <value>以 {0} 排序列表失敗。{1} </value>
+  </data>
+  <data name="InitOverlayLocalFileIsMissing" xml:space="preserve">
+    <value>初始化插件：本機檔案 {0} 不存在！</value>
+  </data>
+  <data name="WSUnsubFail" xml:space="preserve">
+    <value>處理退訂失敗：{0}</value>
+  </data>
+  <data name="RegisterHotkeyError" xml:space="preserve">
+    <value>在 EnableHotKeys() 註冊快捷鍵 {0} + {1} 失敗。</value>
+  </data>
+  <data name="WSMessageSendFailed" xml:space="preserve">
+    <value>傳送訊息失敗：{0}</value>
+  </data>
+  <data name="NetworkParserInitException" xml:space="preserve">
+    <value>無法初始化網路解析器。{0}</value>
+  </data>
+  <data name="OverlayBaseRegisterHotkeyError" xml:space="preserve">
+    <value>註冊快捷鍵失敗！{0}</value>
+  </data>
+  <data name="WSNewSubFail" xml:space="preserve">
+    <value>處理新訂閱失敗。{0}</value>
+  </data>
+  <data name="WSIndexPage" xml:space="preserve">
+    <value>&lt;h1&gt;啟動成功！&lt;/h1&gt;
+        &lt;p&gt;
+            如果這些連結中有任何一個以 “Local:” 開頭顯示且不可點選，那是因為
+            這些浮動視窗正在呼叫本機檔案，並且網頁瀏覽器不允許網站連結到本機檔案。
+        &lt;/p&gt;
+        &lt;p&gt;
+            你必須複製並貼上到你的位址列中。
+        &lt;/p&gt;</value>
+  </data>
+  <data name="WSStartFailed" xml:space="preserve">
+    <value>WS: 啟動失敗。{0}</value>
+  </data>
+  <data name="InitOverlayUrlError" xml:space="preserve">
+    <value>初始化插件：網址解析錯誤！請重新設定浮動視窗網址。（Config.Url = {0}）：{1}</value>
+  </data>
+  <data name="WSShutdownError" xml:space="preserve">
+    <value>WS: 關閉失敗。{0}</value>
+  </data>
+  <data name="IncompatibleAddon" xml:space="preserve">
+    <value>偵測到不相容的插件 {0}。請儘快更新！！</value>
+  </data>
+  <data name="UnregisterHotkeyError" xml:space="preserve">
+    <value>在 DisableHotKeys() 取消註冊快捷鍵 {0} 失敗。</value>
+  </data>
+  <data name="PromptSelectOverlayType" xml:space="preserve">
+    <value>請選擇浮動視窗類型。</value>
+  </data>
+  <data name="MapOverlayShortSpellTimer" xml:space="preserve">
+    <value>技能冷卻</value>
+  </data>
+  <data name="HotkeyActionToggleLock" xml:space="preserve">
+    <value>切換浮動視窗 鎖定</value>
+  </data>
+  <data name="MapOverlayShortMiniParse" xml:space="preserve">
+    <value>資料統計</value>
+  </data>
+  <data name="MapOverlayShortLabel" xml:space="preserve">
+    <value>標籤</value>
+  </data>
+  <data name="HotkeyActionToggleVisible" xml:space="preserve">
+    <value>切換浮動視窗 顯示/隱藏</value>
+  </data>
+  <data name="HotkeyActionToggleClickthrough" xml:space="preserve">
+    <value>切換浮動視窗 滑鼠穿透</value>
+  </data>
+  <data name="TabsESLabel" xml:space="preserve">
+    <value>事件源</value>
+  </data>
+  <data name="GeneralTab" xml:space="preserve">
+    <value>通用</value>
+  </data>
+  <data name="MapOverlaySpellTimer" xml:space="preserve">
+    <value>技能冷卻浮動視窗</value>
+  </data>
+  <data name="ErrorOverlayNameEmpty" xml:space="preserve">
+    <value>名稱不得為空或只有空格。</value>
+  </data>
+  <data name="ErrorOverlayNameNotUnique" xml:space="preserve">
+    <value>名稱不得重複。</value>
+  </data>
+  <data name="MapOverlayMiniParse" xml:space="preserve">
+    <value>資料統計浮動視窗</value>
+  </data>
+  <data name="MapOverlayLabel" xml:space="preserve">
+    <value>標籤浮動視窗</value>
+  </data>
+  <data name="MapESMiniParse" xml:space="preserve">
+    <value>設定</value>
+  </data>  <data name="DuplicateHandlerError" xml:space="preserve">
+    <value>存在針對 {0} 的重名處理器！</value>
+  </data>
+  <data name="WSNotConfidentLink" xml:space="preserve">
+    <value>如果此浮動視窗不支援 ACTWebSocket，此連結可能不會生效。</value>
+  </data>
+  <data name="JsHandlerCallException" xml:space="preserve">
+    <value>呼叫 JS 處理器出錯：{0}</value>
+  </data>
+  <data name="OverlayApiMissingEventsFieldUnsub" xml:space="preserve">
+    <value>取消訂閱呼叫缺少事件欄位：{0}</value>
+  </data>
+  <data name="WSHandlerException" xml:space="preserve">
+    <value>WS: 處理器呼叫失敗。{0}</value>
+  </data>
+  <data name="OverlayApiInvalidHandlerCall" xml:space="preserve">
+    <value>收到無效的處理器呼叫：{0}</value>
+  </data>
+  <data name="OverlayApiMissingEventsField" xml:space="preserve">
+    <value>訂閱呼叫缺少事件欄位：{0}</value>
+  </data>
+  <data name="MissingHandlerError" xml:space="preserve">
+    <value>呼叫的處理器「{0}」不存在！</value>
+  </data>
+  <data name="FFXIVDataRepositoryException" xml:space="preserve">
+    <value>FFXIV DataRepository 檢索失敗。{0}</value>
+  </data>
+  <data name="MissingEventDispatchError" xml:space="preserve">
+    <value>傳送的事件類型「{0}」未註冊！</value>
+  </data>
+  <data name="MissingEventSubError" xml:space="preserve">
+    <value>訂閱的事件「{0}」未註冊！</value>
+  </data>
+  <data name="FFXIVDataSubscriptionException" xml:space="preserve">
+    <value>FFXIV DataSubscription檢索失敗。{0}</value>
+  </data>
+  <data name="EventHandlerException" xml:space="preserve">
+    <value>無法將事件 {0} 傳送到 {1}! {2}</value>
+  </data>
+  <data name="ErrorCouldNotLoadPresets" xml:space="preserve">
+    <value>建立浮動視窗對話方塊：載入預設集浮動視窗失敗。{0}</value>
+  </data>
+  <data name="PromptSelectPreset" xml:space="preserve">
+    <value>請選擇一個預設集浮動視窗。</value>
+  </data>
+  <data name="OverlayPreviewName" xml:space="preserve">
+    <value>預覽</value>
+  </data>
+  <data name="CustomPresetLabel" xml:space="preserve">
+    <value>自訂浮動視窗</value>
+  </data>
+  <data name="PresetUsesUnsupportedType" xml:space="preserve">
+    <value>預設集 {0} 使用不受支援的類型 {1}!</value>
+  </data>
+  <data name="NetworkParserNoFfxiv" xml:space="preserve">
+    <value>找不到 Machina 或 FFXIV 解析插件。</value>
+  </data>
+  <data name="EventConfigTab" xml:space="preserve">
+    <value>基本設定</value>
+  </data>
+  <data name="HotkeyActionToggleEnabled" xml:space="preserve">
+    <value>切換浮動視窗 啟用/關閉</value>
+  </data>
+  <data name="LogNotConnectedError" xml:space="preserve">
+    <value>錯誤：未連線到日誌。</value>
+  </data>
+  <data name="ErrorCouldNotLoadReservedLogLines" xml:space="preserve">
+    <value>FFXIV 自訂日誌行：載入保留日誌行失敗。{0}</value>
+  </data>
+  <data name="ClearCacheRestart" xml:space="preserve">
+    <value>請重啟 ACT 以清除 CEF 快取</value>
+  </data>
+</root>
