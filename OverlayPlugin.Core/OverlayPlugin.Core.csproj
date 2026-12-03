@@ -227,6 +227,9 @@
     <EmbeddedResource Update="Controls\ControlPanel.zh-CN.resx">
       <DependentUpon>ControlPanel.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Update="Controls\ControlPanel.zh-TW.resx">
+      <DependentUpon>ControlPanel.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Update="Controls\GeneralConfigTab.de-DE.resx">
       <DependentUpon>GeneralConfigTab.cs</DependentUpon>
     </EmbeddedResource>
@@ -244,6 +247,9 @@
       <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Update="Controls\GeneralConfigTab.zh-CN.resx">
+      <DependentUpon>GeneralConfigTab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Controls\GeneralConfigTab.zh-TW.resx">
       <DependentUpon>GeneralConfigTab.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Controls\LogPanel.resx">
@@ -264,6 +270,9 @@
     <EmbeddedResource Update="Controls\NewOverlayDialog.zh-CN.resx">
       <DependentUpon>NewOverlayDialog.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Update="Controls\NewOverlayDialog.zh-TW.resx">
+      <DependentUpon>NewOverlayDialog.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Update="Controls\RenameOverlayDialog.de-DE.resx">
       <DependentUpon>RenameOverlayDialog.cs</DependentUpon>
     </EmbeddedResource>
@@ -274,6 +283,9 @@
       <DependentUpon>RenameOverlayDialog.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Controls\RenameOverlayDialog.zh-CN.resx">
+      <DependentUpon>RenameOverlayDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Controls\RenameOverlayDialog.zh-TW.resx">
       <DependentUpon>RenameOverlayDialog.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Controls\WSConfigPanel.de-DE.resx">
@@ -291,6 +303,9 @@
     <EmbeddedResource Update="Controls\WSConfigPanel.zh-CN.resx">
       <DependentUpon>WSConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Update="Controls\WSConfigPanel.zh-TW.resx">
+      <DependentUpon>WSConfigPanel.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Update="EventSources\BuiltinEventConfigPanel.de-DE.resx">
       <DependentUpon>BuiltinEventConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
@@ -298,6 +313,9 @@
       <DependentUpon>BuiltinEventConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="EventSources\BuiltinEventConfigPanel.zh-CN.resx">
+      <DependentUpon>BuiltinEventConfigPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="EventSources\BuiltinEventConfigPanel.zh-TW.resx">
       <DependentUpon>BuiltinEventConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Overlays\LabelOverlayConfigPanel.de-DE.resx">
@@ -316,6 +334,9 @@
       <DependentUpon>LabelOverlayConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Overlays\LabelOverlayConfigPanel.zh-CN.resx">
+      <DependentUpon>LabelOverlayConfigPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Overlays\LabelOverlayConfigPanel.zh-TW.resx">
       <DependentUpon>LabelOverlayConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Overlays\LogParseConfigPanel.de-DE.resx">
@@ -345,6 +366,9 @@
     <EmbeddedResource Update="Overlays\LogParseConfigPanel.zh-CN.resx">
       <DependentUpon>LogParseConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Update="Overlays\LogParseConfigPanel.zh-TW.resx">
+      <DependentUpon>LogParseConfigPanel.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Update="Overlays\MiniParseConfigPanel.de-DE.resx">
       <DependentUpon>MiniParseConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
@@ -366,6 +390,9 @@
     <EmbeddedResource Update="Overlays\MiniParseConfigPanel.zh-CN.resx">
       <DependentUpon>MiniParseConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Update="Overlays\MiniParseConfigPanel.zh-TW.resx">
+      <DependentUpon>MiniParseConfigPanel.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Update="Overlays\SpellTimerConfigPanel.de-DE.resx">
       <DependentUpon>SpellTimerConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
@@ -385,6 +412,9 @@
       <DependentUpon>WSConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Overlays\SpellTimerConfigPanel.zh-CN.resx">
+      <DependentUpon>SpellTimerConfigPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Overlays\SpellTimerConfigPanel.zh-TW.resx">
       <DependentUpon>SpellTimerConfigPanel.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
