@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="sslBox.Text" xml:space="preserve">
+    <value>啟用 SSL</value>
+  </data>
+  <data name="statusLabel.Text" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="stopBtn.Text" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>連接埠：</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>IP 位址</value>
+  </data>
+  <data name="genSslBtn.Text" xml:space="preserve">
+    <value>產生 SSL 憑證</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>狀態：</value>
+  </data>
+  <data name="startBtn.Text" xml:space="preserve">
+    <value>啟動</value>
+  </data>
+  <data name="logDisplay.Text" xml:space="preserve">
+    <value>僅在你*知道*你需要 SSL 時才需啟用它。通常，僅當你想與其他人或其他裝置共享浮動視窗時才需要此功能。請在「共享浮動視窗」分頁中進行設定。它的設定過程更加容易，可以讓你與其他人共享浮動視窗（只需為其提供產生的連結），並且仍然可以與OBS和其他工具一起使用。
+
+
+SSL 功能僅在你擁有 SSL 憑證的情況下才能啟用，可以點選上方的按鈕自動產生，或將 PKCS#12 憑證檔案放置在 %AppData%\Advanced Combat Tracker\Config\OverlayPluginSSL.p12 並重新啟動 ACT。
+
+確保憑證檔案存在後，即可啟用 SSL 功能。</value>
+  </data>
+
+  <data name="label4.Text" xml:space="preserve">
+    <value>浮動視窗：</value>
+  </data>
+  <data name="ctxMenuLinkCopy.Text" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="lblUrlConfidentWarning.Text" xml:space="preserve">
+    <value>如果此浮動視窗不支援 ACTWebSocket，此連結可能不會生效。</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>浮動視窗連結：</value>
+  </data>
+  <data name="simpStartBtn.Text" xml:space="preserve">
+    <value>啟動</value>
+  </data>
+  <data name="settingsPage.Text" xml:space="preserve">
+    <value>直播/本機共享浮動視窗</value>
+  </data>
+  <data name="lblWsserverIntro.Text" xml:space="preserve">
+    <value>OverlayPlugin WSServer 功能簡介：
+
+直播/本機共享浮動視窗：透過此分頁啟動 WS 伺服器後，即可在此電腦上的其他應用程式中使用產生的浮動視窗連結（例如 OBS、衛月版浮動視窗插件等）。如果你具備一定的網路和 SSL 知識，你甚至可以在區域網路中的其他裝置上使用它。但是一般來說，我們建議使用遠端共享浮動視窗分頁，因為它更易於使用。
+
+遠端共享浮動視窗：透過此分頁啟動 WS 伺服器後，即可在連線到網際網路的任何裝置上使用產生的浮動視窗連結（例如你的手機、平板電腦等），你也可以與其他人共享產生的浮動視窗連結。
+
+最後，如果你透過「直播/本機共享浮動視窗」分頁啟動了 WS 伺服器，它將在 ACT 啟動時自動啟動。但如果是透過「遠端共享浮動視窗」分頁啟動的，由於每次啟動都需要產生新的連結，因此不會自動啟動 WS 伺服器。
+</value>
+  </data>
+  <data name="simpStatusLbl.Text" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="simpStatusLabel.Text" xml:space="preserve">
+    <value>狀態：</value>
+  </data>
+  <data name="tunnelPage.Text" xml:space="preserve">
+    <value>遠端共享浮動視窗</value>
+  </data>
+  <data name="introPage.Text" xml:space="preserve">
+    <value>簡介</value>
+  </data>
+  <data name="regionLabel.Text" xml:space="preserve">
+    <value>地區：</value>
+  </data>
+  <data name="simpStopBtn.Text" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="urlGeneratorBox.Text" xml:space="preserve">
+    <value>連結產生器</value>
+  </data>
+  <data name="tokenLabel.Text" xml:space="preserve">
+    <value>權杖：</value>
+  </data>
+</root>

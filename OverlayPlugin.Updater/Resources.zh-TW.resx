@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="UpdateCheckException" xml:space="preserve">
+    <value>檢查更新失敗：
+{0}</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>{0} 錯誤</value>
+  </data>
+  <data name="LogRetry" xml:space="preserve">
+    <value>正在重試...</value>
+  </data>
+  <data name="UpdateFailedError" xml:space="preserve">
+    <value>插件更新失敗。下次執行 ACT 時將不會載入本插件。重試？</value>
+  </data>
+  <data name="LogDownloadFailed" xml:space="preserve">
+    <value>下載失敗：{0}</value>
+  </data>
+  <data name="MsvcrtFailed" xml:space="preserve">
+    <value>MSVCRT 安裝失敗。</value>
+  </data>
+  <data name="StatusError" xml:space="preserve">
+    <value>錯誤</value>
+  </data>
+  <data name="LogResumingDownload" xml:space="preserve">
+    <value>正在繼續下載...</value>
+  </data>
+  <data name="OverlayPluginTitle" xml:space="preserve">
+    <value>OverlayPlugin</value>
+  </data>
+  <data name="LaunchingInstallerFailed" xml:space="preserve">
+    <value>開啟安裝程式失敗：{0}</value>
+  </data>
+  <data name="LogOpeningArchive" xml:space="preserve">
+    <value>正在開啟壓縮檔...</value>
+  </data>
+  <data name="StatusPreparingExtraction" xml:space="preserve">
+    <value>[{0}/{1}]: 正在準備解壓縮...</value>
+  </data>
+  <data name="DownloadFailedContentLengthMissing" xml:space="preserve">
+    <value>下載失敗！遺失下載檔案大小（Content-Length 標頭缺失）。</value>
+  </data>
+  <data name="UpdateParseVersionError" xml:space="preserve">
+    <value>解析版本失敗（國服玩家無須在意，直接關閉）：
+{0}</value>
+  </data>
+  <data name="LogInstallerFailed" xml:space="preserve">
+    <value>錯誤：安裝程式未正確完成。</value>
+  </data>
+  <data name="LogAbortedByUser" xml:space="preserve">
+    <value>使用者已終止。</value>
+  </data>
+  <data name="StatusDownloadStarted" xml:space="preserve">
+    <value>[{0}/{1}]: 下載中...</value>
+  </data>
+  <data name="LogRetryAfter1s" xml:space="preserve">
+    <value>1秒後重試。</value>
+  </data>
+  <data name="StatusDone" xml:space="preserve">
+    <value>[{0}/{1}]: 已完成。</value>
+  </data>
+  <data name="LogExtractionAbortedByUser" xml:space="preserve">
+    <value>解壓縮被使用者終止。</value>
+  </data>
+  <data name="UpdateCheckTitle" xml:space="preserve">
+    <value>{0} 檢查更新</value>
+  </data>
+  <data name="UpdateCefDlFailed" xml:space="preserve">
+    <value>下載 CEF 失敗！詳細資訊請看「OverlayPlugin.dll」分頁。</value>
+  </data>
+  <data name="Exception" xml:space="preserve">
+    <value>例外狀況：{0}</value>
+  </data>
+  <data name="LogLaunchingInstaller" xml:space="preserve">
+    <value>正在執行安裝程式...</value>
+  </data>
+  <data name="LogInstallerWaiting" xml:space="preserve">
+    <value>正在等待安裝程式退出...</value>
+  </data>
+  <data name="OutOfRetries" xml:space="preserve">
+    <value>超過重試次數。</value>
+  </data>
+  <data name="StatusLaunchingInstaller" xml:space="preserve">
+    <value>[{0}/{1}]: 正在執行安裝程式...。</value>
+  </data>
+  <data name="LogDownloading" xml:space="preserve">
+    <value>正在下載「{0}」至 {1}...</value>
+  </data>
+  <data name="StatusCancelling" xml:space="preserve">
+    <value>正在取消...</value>
+  </data>
+  <data name="MsvcrtMissing" xml:space="preserve">
+    <value>你沒有安裝 Microsoft 適用於 Visual Studio 2019 的 Visual C++ 可轉散發套件。
+OverlayPlugin 需要此執行階段。現在安裝？</value>
+  </data>
+  <data name="CreatingTempDirFailed" xml:space="preserve">
+    <value>建立或清空快取目錄「{0}」失敗。{1}</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>{0} 更新</value>
+  </data>
+  <data name="StatusCancelled" xml:space="preserve">
+    <value>已取消！</value>
+  </data>
+  <data name="LogExtractingFiles" xml:space="preserve">
+    <value>正在解壓檔案...</value>
+  </data>
+  <data name="UpdateAlreadyLatest" xml:space="preserve">
+    <value>你使用的是最新版本。</value>
+  </data>
+  <data name="LogDownloadInterrupted" xml:space="preserve">
+    <value>下載被中斷。{0}</value>
+  </data>
+  <data name="UpdateSuccess" xml:space="preserve">
+    <value>更新成功。請重新啟動 ACT 以載入新版插件。</value>
+  </data>
+  <data name="LogBackingUpOldFiles" xml:space="preserve">
+    <value>正在備份舊檔案...</value>
+  </data>
+  <data name="LogRemovingOldBackup" xml:space="preserve">
+    <value>正在刪除舊備份目錄...</value>
+  </data>
+  <data name="LogOverwritingOldFiles" xml:space="preserve">
+    <value>正在替換舊檔案...</value>
+  </data>
+  <data name="LogRestoringBackup" xml:space="preserve">
+    <value>正在還原備份...</value>
+  </data>
+  <data name="LogDone" xml:space="preserve">
+    <value>完成。</value>
+  </data>
+  <data name="LogFailedReplaceDirectory" xml:space="preserve">
+    <value>無法替換舊目錄。{0}</value>
+  </data>
+  <data name="LogMovingDirectory" xml:space="preserve">
+    <value>正在移動目錄...</value>
+  </data>
+  <data name="LogDeletingTempFiles" xml:space="preserve">
+    <value>正在刪除暫存檔案...</value>
+  </data>
+  <data name="LogFailedToDelete" xml:space="preserve">
+    <value>無法刪除 {0}。{1}</value>
+  </data>
+  <data name="LogCleaningUp" xml:space="preserve">
+    <value>正在執行清理...</value>
+  </data>
+  <data name="LogOverwritingOldFilesFailed" xml:space="preserve">
+    <value>無法替換舊檔案：{0}
+警告：插件可能處於無法使用的狀態！！
+再次執行更新檢查或重新安裝插件，否則可能在下次 ACT 重新啟動時無法正常工作。</value>
+  </data>  <data name="SharpCompressOutdatedError" xml:space="preserve">
+    <value>目前載入的 SharpCompress 版本過舊！
+請確保先載入 OverlayPlugin，再載入其他也使用 SharpCompress 的插件（如ACTWebSocket）。</value>
+  </data>
+  <data name="ActUpdateException" xml:space="preserve">
+    <value>透過 ACT 檢查 {0} 的更新失敗，正在改用 GitHub API。{1}</value>
+  </data>
+  <data name="ActUpdateCheckFailed" xml:space="preserve">
+    <value>透過 ACT 檢查 {0} 的更新失敗，正在呼叫 GitHub API 重試。</value>
+  </data>
+  <data name="UpdateSliderDetails" xml:space="preserve">
+    <value>{0} 已更新成功。</value>
+  </data>
+  <data name="LogOverwriteRetry" xml:space="preserve">
+    <value>替換 {0} 檔案失敗，正在重試...
+{1}</value>
+  </data>
+  <data name="LogOverwriteFailed" xml:space="preserve">
+    <value>超過重試次數，更新失敗。</value>
+  </data>
+  <data name="IgnoreUpdateDueToDotGitDirectoryMessage" xml:space="preserve">
+    <value>由於 OverlayPlugin 資料夾是 git 本機儲存庫，跳過自動更新。</value>
+  </data>
+</root>

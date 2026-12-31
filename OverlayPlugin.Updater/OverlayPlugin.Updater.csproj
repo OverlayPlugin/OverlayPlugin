@@ -64,6 +64,9 @@
     <EmbeddedResource Update="CefMissingTab.zh-CN.resx">
       <DependentUpon>CefMissingTab.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Update="CefMissingTab.zh-TW.resx">
+      <DependentUpon>CefMissingTab.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Update="ProgressDisplay.de-DE.resx">
       <DependentUpon>ProgressDisplay.cs</DependentUpon>
     </EmbeddedResource>
@@ -80,6 +83,9 @@
       <DependentUpon>ProgressDisplay.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="ProgressDisplay.zh-CN.resx">
+      <DependentUpon>ProgressDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="ProgressDisplay.zh-TW.resx">
       <DependentUpon>ProgressDisplay.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="Resources.resx">
@@ -103,6 +109,9 @@
       <DependentUpon>UpdateQuestionForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Update="UpdateQuestionForm.zh-CN.resx">
+      <DependentUpon>UpdateQuestionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UpdateQuestionForm.zh-TW.resx">
       <DependentUpon>UpdateQuestionForm.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
