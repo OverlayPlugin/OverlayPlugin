@@ -103,7 +103,7 @@ namespace RainbowMage.OverlayPlugin.Updater
             {
                 MessageBox.Show(
                     Resources.UpdateCefDlFailed,
-                    Resources.ErrorTitle,
+                    string.Format(Resources.ErrorTitle, "OverlayPlugin"),
                     MessageBoxButtons.OK
                 );
 
